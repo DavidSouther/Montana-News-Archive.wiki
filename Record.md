@@ -8,6 +8,6 @@ A record has:
 * **Photos:** Photos of the record itself, ideally the index.
 * **Notes:** A free-form text field.
 * **Medium:** Whether tape, 3/4" tape, or 1" tape
-* **Stories:** A list of the stories contained on the tape
+* **[Stories](/story):** A list of the stories contained on the tape
 
  
